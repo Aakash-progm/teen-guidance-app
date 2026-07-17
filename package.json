@@ -1,0 +1,16 @@
+{
+  "name": "adolescence-guide",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "cms"
+  ],
+  "scripts": {
+    "mobile": "npm run start --workspace=mobile",
+    "mobile:android": "npm run android --workspace=mobile",
+    "mobile:ios": "npm run ios --workspace=mobile",
+    "mobile:web": "npm run web --workspace=mobile",
+    "typecheck": "npm run typecheck --workspaces --if-present"
+  }
+}
